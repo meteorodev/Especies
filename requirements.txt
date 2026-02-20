@@ -1,0 +1,11 @@
+geopandas
+rasterio
+scikit-learn
+pooch
+matplotlib
+seaborn
+shapely
+requests
+numpy<2.0.0
+joblib
+pandas

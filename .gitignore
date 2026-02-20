@@ -1,0 +1,4 @@
+output/data/current/*
+output/data/future/*
+venv
+__pycache__
